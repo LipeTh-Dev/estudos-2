@@ -1,0 +1,10 @@
+            //Dollar tá caro
+function cambioDolar(dolar){
+    let reais = 4.80
+    let resultado = dolar * reais;
+    return resultado.toFixed(2);
+
+}
+let dolarValor = 6;
+valorConvertido = cambioDolar(dolarValor);
+console.log (`O valor convertido de ${dolarValor} é de ${valorConvertido}.`);${valorConvertido}.`);

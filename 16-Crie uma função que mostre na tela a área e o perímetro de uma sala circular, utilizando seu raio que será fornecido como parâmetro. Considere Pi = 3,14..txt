@@ -1,0 +1,10 @@
+            //Calcule Circular nao sabia btw
+function calcularAreaPerimeroCirculo(raio){
+    let pi = 3.14;
+    area = pi * (raio * raio);
+    perimetro = 2 * pi * raio;
+    return {area , perimetro};
+}
+let valorRaio = 3
+let valorFinal = calcularAreaPerimeroCirculo(valorRaio);
+console.log (valorFinal);

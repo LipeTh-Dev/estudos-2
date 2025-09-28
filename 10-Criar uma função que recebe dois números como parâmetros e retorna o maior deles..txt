@@ -1,0 +1,6 @@
+            //função o filho mais velho
+function maior (a , b ){
+    return a > b ? a : b;
+}
+let valor = maior (15 , 30);
+console.log(valor);

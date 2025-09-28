@@ -1,0 +1,6 @@
+            //funçã número dobrado
+function multiplicar(numero){
+    return numero * 2;
+}
+let valor = multiplicar(80);
+console.log (valor);

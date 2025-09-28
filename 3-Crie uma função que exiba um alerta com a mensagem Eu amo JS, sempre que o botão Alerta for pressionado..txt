@@ -1,0 +1,4 @@
+            //Alerta mentiroso
+function alerta(){
+    alert ("Eu amo JS S2")
+};

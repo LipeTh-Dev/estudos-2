@@ -1,0 +1,6 @@
+            //função o filho narcisista
+function dobreIgual(numero){
+    return numero * numero;
+}
+let valor = dobreIgual (4);
+console.log (valor);

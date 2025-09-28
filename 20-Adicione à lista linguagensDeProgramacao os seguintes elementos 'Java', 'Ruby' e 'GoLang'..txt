@@ -1,0 +1,7 @@
+            //Crie uma lista com linguagens
+let listaLinguagens = ["JavaScript" , "C" , "C++" , "Kotlin" , "Python"];
+
+listaLinguagens.push ("Java");
+listaLinguagens.push ("Ruby");
+listaLinguagens.push ("GoLang");
+console.log (listaLinguagens);

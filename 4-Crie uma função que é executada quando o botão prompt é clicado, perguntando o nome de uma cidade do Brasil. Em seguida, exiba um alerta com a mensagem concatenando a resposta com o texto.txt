@@ -1,0 +1,5 @@
+        // Cidade de lembranças
+function insiraTexto() {
+    let cidade = prompt ("Digite uma cidade");
+    alert (`Estive em ${cidade} e lembrei de você`);
+};

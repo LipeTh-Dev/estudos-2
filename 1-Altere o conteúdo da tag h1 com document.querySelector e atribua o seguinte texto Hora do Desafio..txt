@@ -1,0 +1,3 @@
+			//Alterando titulo
+let titulo = document.querySelector ("h1");
+titulo.innerHTML = "Hora do desafio";

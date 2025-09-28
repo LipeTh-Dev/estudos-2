@@ -1,0 +1,4 @@
+			//Console clicado
+function consoleBotao(){
+    console.log(O botao console foi clicado!!);
+}

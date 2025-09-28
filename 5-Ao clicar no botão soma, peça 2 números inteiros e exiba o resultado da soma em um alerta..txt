@@ -1,0 +1,7 @@
+        //Somando e Somindo
+function somando(){
+    let num1 = parseInt(prompt("Digite um número"));
+    let num2 = parseInt(prompt("Digite o número a ser somado"));
+    let resultado = num1 + num2;
+    alert (`A soma dos números é ${resultado}`);
+}

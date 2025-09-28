@@ -1,0 +1,6 @@
+            //funçã com nome 
+function chamarNome (nome){
+    console.log (`Olá ${nome}`);
+}
+
+chamarNome("Felipe");

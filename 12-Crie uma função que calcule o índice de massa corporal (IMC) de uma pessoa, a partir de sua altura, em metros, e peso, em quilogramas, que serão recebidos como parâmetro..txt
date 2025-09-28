@@ -1,0 +1,7 @@
+            //Calcular peso
+function calcularImc (altura , peso){
+   let imc = peso / (altura * altura);
+   return imc;
+}
+let resultado = calcularImc(1.70 , 100);
+console.log(resultado);

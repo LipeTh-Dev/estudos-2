@@ -1,0 +1,4 @@
+            //Crie uma lista com nome
+let listaNomes = ["Felipe" , "Marcos" , "Julia"];
+
+console.log (listaNomes[1]);

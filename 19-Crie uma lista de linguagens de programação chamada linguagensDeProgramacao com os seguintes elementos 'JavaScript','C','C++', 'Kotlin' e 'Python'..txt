@@ -1,0 +1,2 @@
+            //Crie uma lista com linguagens
+let listaLinguagens = ["JavaScript" , "C" , "C++" , "Kotlin" , "Python"];

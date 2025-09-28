@@ -1,0 +1,10 @@
+            //Calcule o perimetro
+function calcularAreaPerimetro(base , altura){
+    let area = altura * base;
+    let perimetro = 2 * (altura + base);
+    return {area , perimetro};
+}
+let valorAltura = 5
+let valorBase = 10
+let valorFinal = calcularAreaPerimetro(valorAltura , valorBase);
+console.log (valorFinal);
